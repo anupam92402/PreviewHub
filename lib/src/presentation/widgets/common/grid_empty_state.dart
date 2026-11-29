@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A glyph and a sentence centred in a collection grid when its search and
 /// filters exclude everything.

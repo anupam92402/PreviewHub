@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../domain/models/font_family_info.dart';
 import '../../../domain/models/preview_hub_route_arguments.dart';
@@ -90,9 +90,8 @@ class _FontsScreenState extends State<FontsScreen> {
               pinned: true,
               expandedHeight:
                   kToolbarHeight +
-                  MediaQuery.textScalerOf(
-                    context,
-                  ).scale(_searchHeight + PreviewFilterBar.heightFor(1)),
+                  MediaQuery.textScalerOf(context)
+                      .scale(_searchHeight + PreviewFilterBar.heightFor(1)),
               scrolledUnderElevation: 0,
               surfaceTintColor: Colors.transparent,
               title: const Text(PreviewHubStrings.sectionFontsTitle),

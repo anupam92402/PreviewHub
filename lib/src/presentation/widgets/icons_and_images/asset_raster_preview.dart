@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../common/small_spinner.dart';
 
@@ -88,9 +88,11 @@ class _AssetRasterPreviewState extends State<AssetRasterPreview> {
       color: widget.tint,
       colorBlendMode: widget.tint == null ? null : BlendMode.srcIn,
       filterQuality: FilterQuality.medium,
-      loadingBuilder:
-          (BuildContext context, Widget child, ImageChunkEvent? progress) =>
-              progress == null ? child : const SmallSpinner(),
+      loadingBuilder: (
+        BuildContext context,
+        Widget child,
+        ImageChunkEvent? progress,
+      ) => progress == null ? child : const SmallSpinner(),
       errorBuilder: (BuildContext context, Object error, StackTrace? stack) {
         final VoidCallback? onFailed = widget.onFailed;
         if (onFailed != null) {

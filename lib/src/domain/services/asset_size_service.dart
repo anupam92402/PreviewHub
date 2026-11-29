@@ -120,9 +120,9 @@ class AssetSizeService {
     final Map<String, String> own = <String, String>{};
     final Set<String> icons = <String>{};
     try {
-      final List<dynamic> manifest =
-          jsonDecode(await _bundle.loadString('FontManifest.json'))
-              as List<dynamic>;
+      final List<dynamic> manifest = jsonDecode(
+        await _bundle.loadString('FontManifest.json'),
+      ) as List<dynamic>;
       for (final Map<String, dynamic> family
           in manifest.cast<Map<String, dynamic>>()) {
         final String key = family['family'] as String? ?? '';

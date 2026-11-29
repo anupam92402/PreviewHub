@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../domain/models/preview_asset.dart';
 import '../../../domain/models/preview_hub_route_arguments.dart';
@@ -60,9 +60,8 @@ class _IconsAndImagesScreenState extends State<IconsAndImagesScreen> {
   /// with the text setting so neither is clipped.
   static double _expandedHeight(BuildContext context) =>
       kToolbarHeight +
-      MediaQuery.textScalerOf(
-        context,
-      ).scale(_searchHeight + PreviewFilterBar.heightFor(2));
+      MediaQuery.textScalerOf(context)
+          .scale(_searchHeight + PreviewFilterBar.heightFor(2));
 
   final AssetMetricsService _metrics = AssetMetricsService();
   late final IconsAndImagesViewModel _viewModel = IconsAndImagesViewModel(

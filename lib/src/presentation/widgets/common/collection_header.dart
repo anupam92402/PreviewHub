@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'preview_filter_bar.dart';
 import 'preview_search_bar.dart';

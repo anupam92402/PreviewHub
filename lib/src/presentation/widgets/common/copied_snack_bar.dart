@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../util/preview_hub_strings.dart';
 
@@ -20,8 +20,7 @@ class CopiedSnackBar extends SnackBar {
     String message = PreviewHubStrings.copied,
   }) {
     Clipboard.setData(ClipboardData(text: text));
-    ScaffoldMessenger.of(
-      context,
-    ).showSnackBar(CopiedSnackBar(message: message));
+    ScaffoldMessenger.of(context)
+        .showSnackBar(CopiedSnackBar(message: message));
   }
 }

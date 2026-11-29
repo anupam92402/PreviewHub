@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A full-size progress ring with a sentence under it, filling a screen while
 /// its content loads.

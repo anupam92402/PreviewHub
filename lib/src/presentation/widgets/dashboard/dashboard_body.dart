@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../domain/models/preview_hub_config.dart';
 import '../../../domain/models/preview_hub_route_arguments.dart';

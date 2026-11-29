@@ -1,6 +1,6 @@
 import 'dart:math' as math;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Strokes a shimmer border's outline with a sweep gradient that is clear
 /// everywhere but a band of [color], turned a little further each frame.

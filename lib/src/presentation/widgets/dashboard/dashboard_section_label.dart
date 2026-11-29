@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Small caps heading with a rule running to the edge.
 class DashboardSectionLabel extends StatelessWidget {

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// An on/off value in a Rive panel, as a labelled switch.
 class RiveSwitchRow extends StatelessWidget {

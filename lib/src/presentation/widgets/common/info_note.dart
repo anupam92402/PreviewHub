@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A small info glyph beside a muted sentence, explaining what a screen shows.
 class InfoNote extends StatelessWidget {

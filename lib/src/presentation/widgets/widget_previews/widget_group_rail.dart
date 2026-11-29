@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// The hairline tying a widget group's rows together in the index.
 class WidgetGroupRail extends StatelessWidget {

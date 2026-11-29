@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../domain/models/preview_hub_config.dart';
 import '../../../domain/models/preview_hub_route_arguments.dart';
@@ -120,9 +120,9 @@ class _PreviewHubDashboardState extends State<PreviewHubDashboard> {
   }
 
   /// Pushes the gallery route [name] with [arguments].
-  void _push(String name, PreviewHubArguments arguments) => Navigator.of(
-    context,
-  ).push(PreviewHubRouter.route(name, arguments: arguments));
+  void _push(String name, PreviewHubArguments arguments) =>
+      Navigator.of(context)
+          .push(PreviewHubRouter.route(name, arguments: arguments));
 
   @override
   Widget build(BuildContext context) {

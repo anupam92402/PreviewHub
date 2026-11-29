@@ -1,6 +1,6 @@
 import 'dart:math' as math;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Paints the asset-size ring: an empty track, then one arc per slice
 /// clockwise from twelve o'clock, with the picked slice thicker and the

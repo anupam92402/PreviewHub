@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../domain/models/preview_asset.dart';
 import '../../../domain/services/asset_metrics_service.dart';

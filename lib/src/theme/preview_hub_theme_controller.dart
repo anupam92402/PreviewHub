@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Holds the gallery's light/dark choice.
 class PreviewHubThemeController extends ValueNotifier<ThemeMode> {

@@ -23,9 +23,9 @@ class FontCatalogService {
 
   /// Every family, app fonts first, each with its faces lightest first.
   Future<List<FontFamilyInfo>> load() async {
-    final List<dynamic> manifest =
-        jsonDecode(await _bundle.loadString('FontManifest.json'))
-            as List<dynamic>;
+    final List<dynamic> manifest = jsonDecode(
+      await _bundle.loadString('FontManifest.json'),
+    ) as List<dynamic>;
 
     final List<FontFamilyInfo> families = manifest
         .cast<Map<String, dynamic>>()

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Stands in for an animation that could not be played: a glyph and a caption
 /// that shrink to fit the box they are given, the caption dropping out when

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../domain/models/widget_preview.dart';
 import '../../widgets/widget_previews/widget_case_card.dart';

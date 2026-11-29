@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// The rounded card the Rive detail panels sit in, titled, with an optional
 /// action beside the title.

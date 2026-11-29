@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A small tinted pill inside the search field saying how many items match.
 class SearchResultCount extends StatelessWidget {

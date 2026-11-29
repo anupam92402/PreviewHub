@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../domain/models/preview_hub_route_arguments.dart';
 import '../presentation/screens/asset_size/asset_size_screen.dart';

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A muted sentence inside a Rive panel card, for when it has nothing to list.
 class RivePanelMessage extends StatelessWidget {

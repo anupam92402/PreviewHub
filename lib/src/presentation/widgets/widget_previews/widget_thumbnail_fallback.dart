@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Shown in a thumbnail in place of a widget or image that could not be
 /// drawn.

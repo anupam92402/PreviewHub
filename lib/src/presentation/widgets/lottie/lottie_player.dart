@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
 import 'package:lottie/lottie.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../domain/models/lottie_asset.dart';
 import '../../../domain/models/preview_asset.dart';

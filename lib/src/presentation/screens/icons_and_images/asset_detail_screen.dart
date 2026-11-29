@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../domain/models/asset_metrics.dart';
 import '../../../domain/models/preview_asset.dart';
@@ -189,9 +189,9 @@ class _AssetDetailScreenState extends State<AssetDetailScreen> {
                         PreviewHubStrings.assetIconSizes,
                         style: Theme.of(context).textTheme.labelMedium
                             ?.copyWith(
-                              color: Theme.of(
-                                context,
-                              ).colorScheme.onSurfaceVariant,
+                              color: Theme.of(context)
+                                  .colorScheme
+                                  .onSurfaceVariant,
                             ),
                       ),
                       const SizedBox(height: 8),
@@ -276,9 +276,9 @@ class _AssetDetailScreenState extends State<AssetDetailScreen> {
                               ? DetailRow(
                                   label: PreviewHubStrings.detailError,
                                   value: _describeFailure(),
-                                  valueColor: Theme.of(
-                                    context,
-                                  ).colorScheme.error,
+                                  valueColor: Theme.of(context)
+                                      .colorScheme
+                                      .error,
                                 )
                               : const SizedBox.shrink(),
                     ),

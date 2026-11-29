@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../domain/models/widget_preview.dart';
 import 'widget_thumbnail_fallback.dart';
@@ -48,9 +48,11 @@ class WidgetPreviewThumbnail extends StatelessWidget {
               image: image,
               fit: BoxFit.cover,
               alignment: Alignment.topCenter,
-              errorBuilder:
-                  (BuildContext context, Object error, StackTrace? stack) =>
-                      const WidgetThumbnailFallback(),
+              errorBuilder: (
+                BuildContext context,
+                Object error,
+                StackTrace? stack,
+              ) => const WidgetThumbnailFallback(),
             ),
           },
         ),

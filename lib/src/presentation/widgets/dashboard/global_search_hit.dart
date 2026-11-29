@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// One hit in the landing screen's search results.
 class GlobalSearchHit extends StatelessWidget {

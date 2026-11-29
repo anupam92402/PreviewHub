@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// One line of the font sample checklist: a tick or an empty ring beside the
 /// name of a choice.

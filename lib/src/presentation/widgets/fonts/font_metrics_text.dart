@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// One line of sample text, optionally with its baseline ruled across it, so
 /// families and sizes set side by side can be checked for alignment.

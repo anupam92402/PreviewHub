@@ -1,3 +1,7 @@
+## 0.0.6
+- Migrated from `package:flutter/material.dart` to `package:material_ui/material_ui.dart`; newer Flutter releases deprecate the old import.
+- **Breaking:** now requires Flutter `>=3.47.0` and Dart `^3.13.0`.
+
 ## 0.0.5
 - Added a state machine inputs panel to the Rive detail page: switches, number fields and trigger buttons that stay in sync with the animation.
 - Added a Rive events button to the app bar, with a count badge and a sheet listing each event the animation reports.

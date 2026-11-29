@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../util/preview_hub_strings.dart';
 import 'search/preview_search_field.dart';

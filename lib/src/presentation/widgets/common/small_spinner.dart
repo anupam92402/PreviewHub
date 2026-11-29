@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A small centred progress ring, for a box whose content is still loading.
 class SmallSpinner extends StatelessWidget {

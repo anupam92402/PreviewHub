@@ -1,6 +1,6 @@
 name: preview_hub
 description: "A runnable gallery for previewing a design system's widgets, icons, images, animations and font families on a real device."
-version: 0.0.5
+version: 0.0.6
 repository: https://github.com/anupam92402/PreviewHub
 issue_tracker: https://github.com/anupam92402/PreviewHub/issues
 documentation: https://github.com/anupam92402/PreviewHub#readme
@@ -13,8 +13,8 @@ topics:
   - developer-tools
 
 environment:
-  sdk: ^3.12.2
-  flutter: ">=3.44.0"
+  sdk: ^3.13.0
+  flutter: ">=3.47.0"
 
 dependencies:
   flutter:
@@ -23,6 +23,7 @@ dependencies:
   flutter_svg: ^2.3.0
   http: ^1.6.0
   lottie: ^3.5.1
+  material_ui: ^1.11.1
   rive: ^0.14.11
 
 dev_dependencies:

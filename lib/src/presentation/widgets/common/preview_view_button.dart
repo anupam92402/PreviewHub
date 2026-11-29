@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../domain/models/asset_sort_order.dart';
 import '../../../util/preview_hub_colors.dart';

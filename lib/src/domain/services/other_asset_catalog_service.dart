@@ -108,9 +108,9 @@ class OtherAssetCatalogService {
   Future<Set<String>> _fontFiles() async {
     final Set<String> files = <String>{};
     try {
-      final List<dynamic> manifest =
-          jsonDecode(await _bundle.loadString('FontManifest.json'))
-              as List<dynamic>;
+      final List<dynamic> manifest = jsonDecode(
+        await _bundle.loadString('FontManifest.json'),
+      ) as List<dynamic>;
       for (final Map<String, dynamic> family
           in manifest.cast<Map<String, dynamic>>()) {
         for (final Map<String, dynamic> font

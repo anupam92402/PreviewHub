@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../../domain/models/asset_size_report.dart';
 import '../../../domain/models/lottie_asset.dart';
@@ -63,9 +63,9 @@ class _AssetSizeScreenState extends State<AssetSizeScreen> {
     super.dispose();
   }
 
-  void _push(String name, PreviewHubArguments arguments) => Navigator.of(
-    context,
-  ).push(PreviewHubRouter.route(name, arguments: arguments));
+  void _push(String name, PreviewHubArguments arguments) =>
+      Navigator.of(context)
+          .push(PreviewHubRouter.route(name, arguments: arguments));
 
   /// Opens the preview of [entry]: its detail page, for a font file the fonts
   /// screen on the family it belongs to, and for any other file the Other

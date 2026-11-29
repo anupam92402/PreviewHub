@@ -95,9 +95,9 @@ class AssetSizeReport {
       .toList(growable: false);
 
   /// Bytes of every asset in [category].
-  int bytesOf(AssetSizeCategory category) => entriesOf(
-    category,
-  ).fold(0, (int total, AssetSizeEntry entry) => total + entry.bytes);
+  int bytesOf(AssetSizeCategory category) =>
+      entriesOf(category)
+          .fold(0, (int total, AssetSizeEntry entry) => total + entry.bytes);
 
   /// Share of the total [category] takes, from 0 to 1.
   double shareOf(AssetSizeCategory category) {
